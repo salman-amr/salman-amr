@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mohammed Salman 👋
 
-<!--
-**salman-amr/salman-amr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aerospace • Mechanical • Robotics**
 
-Here are some ideas to get you started:
+I'm a Mechanical Engineering student from India, learning by building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm into
+- ✈️ Aircraft and aerospace
+- ⚙️ Mechanical design
+- 🤖 Robotics
+- 🏎️ Cars and gaming
+
+### 🌱 Currently
+- Learning GitHub
+- Working on my first engineering project
+
+### 🎯 Goal
+To combine aerospace and robotics to build intelligent flying machines and robots for air and space.
